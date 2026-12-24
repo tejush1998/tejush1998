@@ -16,3 +16,6 @@ Full-stack developer building backend systems, calmer web tools, and small local
 ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat-square&logo=nodedotjs)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat-square&logo=mysql)
 ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat-square)
+![Terraform](https://img.shields.io/badge/-Terraform-333333?style=flat-square&logo=terraform)
+![BigQuery](https://img.shields.io/badge/-BigQuery-333333?style=flat-square&logo=googlebigquery)
+![Shell](https://img.shields.io/badge/-Shell-333333?style=flat-square&logo=gnubash)
