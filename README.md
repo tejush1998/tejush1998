@@ -11,11 +11,9 @@ Full-stack developer building backend systems, calmer web tools, and small local
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat-square&logo=typescript)
 ![Go](https://img.shields.io/badge/-Go-333333?style=flat-square&logo=go)
-![Python](https://img.shields.io/badge/-Python-333333?style=flat-square&logo=python)
 ![C](https://img.shields.io/badge/-C-333333?style=flat-square&logo=c)
 ![React](https://img.shields.io/badge/-React-333333?style=flat-square&logo=react)
 ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat-square&logo=nodedotjs)
-![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square&logo=docker)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat-square&logo=mysql)
 ![Redis](https://img.shields.io/badge/-Redis-333333?style=flat-square&logo=redis)
 ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat-square)
