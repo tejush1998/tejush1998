@@ -15,5 +15,4 @@ Full-stack developer building backend systems, calmer web tools, and small local
 ![React](https://img.shields.io/badge/-React-333333?style=flat-square&logo=react)
 ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat-square&logo=nodedotjs)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat-square&logo=mysql)
-![Redis](https://img.shields.io/badge/-Redis-333333?style=flat-square&logo=redis)
 ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat-square)
