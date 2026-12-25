@@ -1,6 +1,6 @@
 ### Hi, I'm Tejush 👋
 
-Full-stack developer building backend systems, calmer web tools, and small local-first software.
+Full-stack developer leaning backend, building digital wellbeing tools, and contributing to open source.
 
 - 🌐 &nbsp;Merged into [chromium/chromium](https://github.com/chromium/chromium/commit/1193ebf2bd7d74cd501c601f4a6ff8e277aaf787): stopped `chrome://history` from jumping to the top on automatic 90-day visit expiry
 - 🔧 &nbsp;Merged PRs into [chatwoot](https://github.com/chatwoot/chatwoot/pull/14704), [PDFCraft](https://github.com/PDFCraftTool/pdfcraft/pull/299), [Sharkord](https://github.com/Sharkord/sharkord/pull/759), and [server-survival](https://github.com/pshenok/server-survival/pull/185)
